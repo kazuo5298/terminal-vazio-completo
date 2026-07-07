@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VAZIO // Terminal</title>
+  <link rel="stylesheet" href="styles.css?v=19" />
+</head>
+<body>
+  <main class="terminal-window" aria-label="Terminal VAZIO">
+    <section class="screen">
+      <img class="background-symbol" src="assets/inscritos.gif" alt="" aria-hidden="true" />
+      <div class="scanlines"></div>
+      <div class="glare"></div>
+      <div id="terminal" class="terminal" role="log" aria-live="polite">
+        <div class="boot dim">VAZIO [VERSÃO 1.0]</div>
+        <div class="boot dim">CONEXÃO ESTABELECIDA.</div>
+      </div>
+      <form id="terminalForm" autocomplete="off">
+        <label for="command">C:\VAZIO&gt;</label>
+        <div class="input-wrap">
+          <input id="command" name="command" autofocus spellcheck="false" maxlength="500" aria-label="Digite sua mensagem" />
+          <span class="cursor" aria-hidden="true"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+  <section id="bootSequence" class="boot-sequence" aria-label="Inicialização do computador" hidden>
+    <video id="bootVideo" preload="auto" playsinline>
+      <source src="assets/boot-sequence.mp4" type="video/mp4" />
+    </video>
+  </section>
+  <audio id="xpStartupSound" src="assets/xp-startup.mp3" preload="auto"></audio>
+  <main id="xpDesktop" class="xp-desktop" aria-label="Área de trabalho" hidden>
+    <div class="desktop-icons">
+      <button class="desktop-icon" type="button" data-system-icon>
+        <img class="system-art" src="assets/my-computer.png" alt="" /><span>Meu computador</span>
+      </button>
+      <button class="desktop-icon trash-icon" type="button" data-system-icon>
+        <img class="system-art" src="assets/recycle-bin.png" alt="" /><span>Lixeira</span>
+      </button>
+      <button class="desktop-icon" type="button" data-system-icon>
+        <img class="system-art pixel-icon" src="assets/internet.png" alt="" /><span>Internet</span>
+      </button>
+      <button class="desktop-icon text-file" type="button" data-note="vespera">
+        <span class="file-art">TXT</span><span>Véspera do<br />evento.txt</span>
+      </button>
+      <button class="desktop-icon text-file" type="button" data-note="angelica"><span class="file-art">TXT</span><span>Carta para<br />Angélica.txt</span></button>
+      <button class="desktop-icon text-file" type="button" data-note="caio"><span class="file-art">TXT</span><span>Carta para<br />Caio.txt</span></button>
+      <button class="desktop-icon text-file" type="button" data-note="larduce"><span class="file-art">TXT</span><span>Carta para Padre<br />Larduce.txt</span></button>
+      <button class="desktop-icon text-file" type="button" data-note="camila"><span class="file-art">TXT</span><span>Carta para<br />Camila.txt</span></button>
+      <button class="desktop-icon text-file" type="button" data-note="julio"><span class="file-art">TXT</span><span>Carta para<br />Júlio.txt</span></button>
+      <button class="desktop-icon text-file" type="button" data-note="algusto"><span class="file-art">TXT</span><span>Carta para<br />Algusto.txt</span></button>
+    </div>
+
+    <section class="notepad" id="notepad" aria-label="Bloco de Notas" hidden>
+      <header class="notepad-title">
+        <span id="notepadTitle">📝 Véspera do evento.txt - Bloco de Notas</span>
+        <button type="button" id="closeNotepad" aria-label="Fechar">×</button>
+      </header>
+      <nav class="notepad-menu" aria-hidden="true">Arquivo&nbsp;&nbsp; Editar&nbsp;&nbsp; Formatar&nbsp;&nbsp; Exibir&nbsp;&nbsp; Ajuda</nav>
+      <article class="notepad-content" data-note-document="vespera" data-title="Véspera do evento.txt">
+        <h1>Véspera do evento</h1>
+        <p>Quero deixar isto escrito porque amanhã, quando tudo der certo, vai aparecer muita gente querendo tomar para si parte do mérito. Sempre aparece.</p>
+        <p>O ritual está confirmado para o grande evento. Está tudo pronto. Revisei pessoalmente o necessário e não aceitei desculpas de ninguém. Se dependesse dessa gente, ainda estariam discutindo onde colocar as mesas.</p>
+        <p>Simão me garantiu outra vez que Rivimaranhe será conhecida no mundo inteiro. Foram essas as palavras dele: no mundo inteiro. Eu disse que conseguiria colocar esta cidade no mapa quando ninguém dava nada por ela. Riram de mim. Amanhã eu gostaria de ver quem ainda vai rir.</p>
+        <p>É claro que Simão teve participação nisso. Não sou injusto. Ele enxerga certas oportunidades antes dos outros. Foi assim com Caio, anos atrás. A ideia de mexer no dinheiro do hospital foi dele. O objetivo era deixar Caio vulnerável, tirar dele qualquer segurança para que, quando precisássemos, fosse mais fácil dobrá-lo.</p>
+        <p>Eu executei tudo.</p><p>E executei bem.</p>
+        <p>Às vezes, Simão fala daquele golpe como se tivesse feito tudo sozinho. Ter uma ideia é fácil. Quero ver conseguir assinaturas, acertar os números e sorrir na frente de Caio sem demonstrar nada. Isso ele não fez. Além do mais, ninguém saiu perdendo tanto quanto dizem. O hospital continuou funcionando. Eu ganhei o que me era devido e Caio acabou exatamente onde precisava estar.</p>
+        <p>Amanhã é apenas a primeira parte. Simão diz que depois haverá mais dois rituais, preparando um último, muito maior. É esse que vai trazer o “Super-Homem”.</p>
+        <p>Ainda acho o nome ridículo.</p>
+        <p>Um homem com a idade dele usando expressão de história em quadrinhos deveria causar vergonha. Mas vi coisas suficientes para não duvidar completamente. Se esse Super-Homem existe mesmo — seja lá o que for — pretendo estar ao lado dele quando chegar. Não no meio da multidão. Ao lado.</p>
+        <p>Confesso que estou entusiasmado com os próximos dois. O ritual de amanhã já será o maior projeto que esta cidade viu, e ainda é só o começo. Depois virão reconhecimento, investimentos e gente importante querendo falar comigo. Finalmente vão precisar vir até mim.</p>
+        <p>Também haverá dinheiro. Muito mais do que consegui até hoje. Não vejo problema em admitir isso aqui. Passei anos fingindo que trabalhava apenas “pelo povo”. Em público, continuarei dizendo. É uma frase boa e eles gostam de ouvi-la.</p>
+        <p>Mas isto é meu.</p>
+        <p>Eu trouxe Simão para perto. Eu mantive a cidade sob controle. Eu preparei o evento. Se amanhã Rivimaranhe entrar para a história, entrará durante o meu mandato e por minha causa.</p>
+        <p>Preciso dormir. Amanhã haverá fotografias, discursos e muita gente apertando minha mão.</p>
+        <p>Que aproveitem.</p>
+        <p>Depois de amanhã, quando entenderem o que aconteceu, já será tarde demais para fingirem que não fui eu.</p>
+        <p>Ronaldo</p>
+      </article>
+      <article class="notepad-content" data-note-document="angelica" data-title="Carta para Angélica.txt" hidden>
+        <h1>Para Angélica</h1><p>Sra. Angélica Almeida Santos,</p>
+        <p>Quero agradecer pela sua contribuição para o evento. Simão me informou do valor, embora eu já imaginasse que a senhora não deixaria passar uma oportunidade dessa importância.</p>
+        <p>Seu shopping fez bem à cidade. Admito que, quando apresentou o projeto, não esperava que fosse crescer tanto. Não por falta de confiança na senhora, naturalmente. É apenas um ramo complicado, ainda mais para uma mulher cuidando de tudo praticamente sozinha. Muita gente teria desistido.</p>
+        <p>Sei também que passou por dificuldades desde a morte do seu filho. Não vou fingir que compreendo uma dor dessas, mas talvez seja justamente por isso que Simão tenha aparecido na sua vida. Ele costuma encontrar as pessoas quando elas mais precisam ser encontradas.</p>
+        <p>Amanhã será uma ocasião histórica. Sua ajuda será lembrada, mas é importante que todos entendam que o evento pertence à prefeitura. Peço apenas que não faça anúncios sem falar comigo antes. Dinheiro ajuda bastante, mas uma cidade não é administrada como um conjunto de lojas.</p>
+        <p>Espero encontrá-la no espaço reservado às autoridades e aos principais colaboradores.</p><p>Ronaldo<br />Prefeito de Rivimaranhe</p>
+      </article>
+      <article class="notepad-content" data-note-document="caio" data-title="Carta para Caio.txt" hidden>
+        <h1>Para Caio</h1><p>Caio,</p>
+        <p>Simão disse que o hospital está preparado e que você vai colaborar com tudo aquilo que for necessário depois do evento. Espero que dessa vez não haja imprevistos.</p>
+        <p>Sei que você ainda me culpa pelo que aconteceu anos atrás. Pode continuar, se isso lhe faz bem. Mas nós dois sabemos que você assinou os documentos. Ninguém colocou uma arma na sua cabeça. O salário era bom, a casa era boa e, enquanto o dinheiro entrou, você não fez pergunta nenhuma.</p>
+        <p>Só passou a se importar quando o problema entrou na sua casa.</p>
+        <p>Não escrevo isso para provocar. Escrevo porque você tem o hábito irritante de reorganizar as lembranças até parecer a única vítima da história. Não é. Você fez suas escolhas, assim como todos nós.</p>
+        <p>Apesar de tudo, Simão investiu no seu hospital quando ninguém mais investiria. Deu a você recursos, proteção e uma utilidade. Em troca, pediu coisas que já não serviriam para mais ninguém. Corpos, sangue e pacientes sem possibilidade de recuperação. Não vejo motivo para tanto conflito moral depois de tudo o que você já fez.</p>
+        <p>Faça sua parte amanhã. Mantenha o hospital disponível e entregue a Simão aquilo que ele solicitar.</p><p>Você deve isso a ele.</p><p>E, embora não goste de admitir, deve a mim também.</p><p>Ronaldo</p>
+      </article>
+      <article class="notepad-content" data-note-document="larduce" data-title="Carta para o padre Larduce.txt" hidden>
+        <h1>Para o padre Larduce</h1><p>Padre Larduce,</p>
+        <p>Preciso que seu sermão de amanhã seja breve. O cronograma está apertado e não podemos atrasar o evento porque o senhor resolveu se empolgar diante do público.</p>
+        <p>Fale sobre união, sacrifício e renovação. São palavras simples e funcionam bem com o povo. Não mencione diretamente o ritual. Simão dará o sinal quando chegar a hora.</p>
+        <p>Também seria prudente evitar qualquer referência a julgamento, pecado ou inocência. Certas palavras ficam estranhas quando saem da boca de certas pessoas.</p>
+        <p>Não precisa se ofender. Conheço seu talento. Poucos homens conseguiriam aumentar o dízimo três vezes e ainda fazer os fiéis agradecerem pela oportunidade de pagar. Sempre admirei pessoas capazes de transformar a fraqueza alheia em obediência.</p>
+        <p>Mas não confunda obediência com respeito.</p>
+        <p>Sei de algumas coisas que chegam até o senhor pelas confissões. Sei também de algumas coisas que não chegaram por elas. Portanto, faça o sermão, sorria para as famílias e cumpra o combinado. Depois disso, poderá chamar o que acontecer de milagre, revelação ou qualquer nome que alivie sua consciência.</p>
+        <p>Imagino que já tenha bastante prática.</p><p>Ronaldo<br />Prefeito de Rivimaranhe</p>
+      </article>
+      <article class="notepad-content" data-note-document="camila" data-title="Carta para Camila.txt" hidden>
+        <h1>Para Camila</h1><p>Dona Camila,</p>
+        <p>Estive novamente diante daquele seu quadro da praça. O vermelho. Não sei o nome correto da técnica — parece que as figuras estão sofrendo ou derretendo, mas ele prende a atenção. Há quadros bonitos que a pessoa esquece assim que vira as costas. Os seus não são assim.</p>
+        <p>Simão tem sorte.</p>
+        <p>Talvez não perceba, porque homens como ele passam tanto tempo pensando em coisas grandiosas que deixam de olhar para aquilo que já possuem. Eu perceberia. Uma mulher bonita, respeitada e com talento próprio não deveria ser tratada como parte da mobília de uma casa.</p>
+        <p>Ouvi dizer que a senhora anda tentando falar com algumas pessoas sobre o comportamento dele. Meu conselho é que tenha cuidado. A cidade gosta de Simão e não costuma tratar bem mulheres que fazem acusações contra o próprio marido. Mesmo quando elas têm razão.</p>
+        <p>Principalmente quando têm razão.</p>
+        <p>Se algum dia precisar conversar longe dele, meu gabinete estará disponível. Naturalmente, seria melhor que essa conversa ficasse apenas entre nós. Posso ajudá-la mais do que imagina.</p>
+        <p>Também gostaria de encomendar uma obra. Algo para o meu escritório, mas não tão desagradável quanto as últimas. Talvez um retrato. A senhora conseguiria fazer com que eu parecesse um pouco mais jovem, imagino.</p><p>Escreva diretamente para mim.</p><p>Ronaldo</p>
+      </article>
+      <article class="notepad-content" data-note-document="julio" data-title="Carta para Júlio.txt" hidden>
+        <h1>Para Júlio</h1><p>Diretor Júlio Cardoso Cavalcanti,</p>
+        <p>A escola e a faculdade participarão do evento conforme combinado. Quero os alunos organizados, acompanhados pelos professores e longe das áreas reservadas.</p><p>Especialmente os mais novos.</p>
+        <p>Recebi comentários sobre sua maneira de lidar com certas crianças. Não colocarei detalhes no papel. O senhor sabe a que me refiro.</p>
+        <p>Não pense que sua posição o protege por completo. Eu tolero muitas coisas quando elas são úteis para a cidade, mas há comportamentos que não são úteis nem mesmo para quem os pratica. São apenas repugnantes.</p>
+        <p>Por enquanto, não quero escândalo às vésperas do maior evento do meu governo. É a única razão pela qual esta carta não tem outro conteúdo e outro destinatário.</p>
+        <p>Mantenha distância das crianças. Cumpra sua função. Depois do evento, decidirei o que fazer a seu respeito.</p><p>Não me obrigue a antecipar essa decisão.</p><p>Ronaldo<br />Prefeito de Rivimaranhe</p>
+      </article>
+      <article class="notepad-content" data-note-document="algusto" data-title="Carta para Algusto.txt" hidden>
+        <h1>Para Algusto</h1><p>Algusto,</p>
+        <p>Simão insiste que sua música será importante amanhã. Portanto, deixarei que toque durante o evento.</p>
+        <p>Só peço que escolha alguma coisa que as pessoas consigam escutar sem querer ir embora. Ouvi suas composições recentes e, francamente, não sei se aquilo é música ou apenas barulho de alguém precisando dormir.</p>
+        <p>Você teve sucesso muito jovem e isso lhe fez mal. Começou a acreditar que talento bastava. Não basta. Um disco vendeu bem, as pessoas disseram que você era um gênio e, desde então, você parece esperar que o mundo venha bater à sua porta outra vez.</p><p>Não virá.</p>
+        <p>Simão pode falar sobre o Vazio o quanto quiser, mas nenhum Vazio é responsável pela sua carreira. Você se afundou porque não aprendeu a fazer aquilo que importa quando a sorte acabou.</p>
+        <p>Amanhã terá outra oportunidade. Talvez a última. Apresente-se sóbrio, toque no horário e siga as instruções de Simão. Se fizer isso direito, haverá jornalistas, visitantes e gente com dinheiro na cidade. Alguém pode se lembrar do seu nome.</p><p>E, quando isso acontecer, tente não estragar tudo novamente.</p><p>Ronaldo</p>
+      </article>
+    </section>
+
+    <footer class="taskbar">
+      <button class="start-button" type="button"><img src="assets/windows-start-logo.png" alt="" /> iniciar</button>
+      <div class="task-spacer"></div>
+      <div class="tray"><span>🔊</span><time id="xpClock">00:00</time></div>
+    </footer>
+  </main>
+  <script src="app.js?v=34"></script>
+</body>
+</html>
